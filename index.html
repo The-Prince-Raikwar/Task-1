@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Modern Website</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+      <nav class="nav-container">
+        <h2 class="logo">My Website</h2>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Responsive Frontend Interface</h1>
+        <p>A highly optimized, gorgeous design built from scratch using semantic HTML, custom CSS variables, and modern web standards.</p>
+        <button class="btn btn-primary">Get Started</button>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section" id="services">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+        <p>We craft lightning-fast, visually stunning digital experiences.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1: Performance -->
+        <div class="card">
+          <div class="card-icon-container">
+            <!-- Replace 'assets/fast-performance.png' with your local performance icon file path -->
+            <img src="assets/fast-performance.png" alt="Fast Performance Icon" class="card-icon-img" />
+          </div>
+          <h3>Fast Performance</h3>
+          <p>Optimized for speed, minimal bundle sizes, and an ultra-smooth user experience.</p>
+        </div>
+
+        <!-- Card 2: Responsive -->
+        <div class="card">
+          <div class="card-icon-container">
+            <!-- Replace 'assets/responsive-design.png' with your local responsive device icon file path -->
+            <img src="assets/responsive-design.png" alt="Responsive Design Icon" class="card-icon-img" />
+          </div>
+          <h3>Responsive Design</h3>
+          <p>Works perfectly on mobile screens, tablets, and massive desktop monitors.</p>
+        </div>
+
+        <!-- Card 3: Modern UI -->
+        <div class="card">
+          <div class="card-icon-container">
+            <!-- Replace 'assets/modern-ui.png' with your local palette icon file path -->
+            <img src="assets/modern-ui.png" alt="Modern UI Icon" class="card-icon-img" />
+          </div>
+          <h3>Modern UI</h3>
+          <p>A clean, attractive, and accessible interface built on a logical layout system.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="contact-card">
+        <h2>Get in Touch</h2>
+        <p>Have questions? Drop your details below and we'll reach out shortly.</p>
+        
+        <form class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+          <button type="submit" class="btn btn-submit">Submit Form</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 My Website. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
